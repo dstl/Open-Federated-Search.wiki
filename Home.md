@@ -230,9 +230,9 @@ If you are setting up a new Elasticsearch repository you can insert your choice 
 
 See the [project wiki](https://github.com/dstl/OFS/wiki)  for futher information including:
 
-- [The REST service API](https://github.com/dstl/OFS/wiki/REST-API).
-- [The OpenSearch Description Document](https://github.com/dstl/OFS/OpenSearch-Description-Document)  (in XML).
-- [Guidance for developing plug-ins for other search engines](https://github.com/dstl/wiki/Development-Guide).
+- [The REST service API](https://github.com/dstl/Open-Federated-Search/wiki/OFS-REST-API).
+- [The OpenSearch Description Document](https://github.com/dstl/Open-Federated-Search/wiki/OFS-OpenSearch-Description-Document)  (in XML).
+- [Guidance for developing plug-ins for other search engines](https://github.com/dstl/Open-Federated-Search/wiki/Developers-Guide).
 
 
 
