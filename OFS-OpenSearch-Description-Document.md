@@ -72,6 +72,6 @@ For convenience, the meaning of all the relevant terms from the cited specificat
          	
     norepo={OFS:repoList} Exclude searching of named repositories, where {repoList} is a comma separated list of repo names.
          
-    noindex={OFS: indexList} Exclude searching of specific indexes on specific repository 				  name, where {indexList} is slash separated list of indexes to ignore on the specified repository name, comma separated between repo names, e.g. &noindex=repo1/index1/index2,repo2/index3/index4 
+    noindex={OFS: indexList} Exclude searching of specific indexes on specific repository name, where {indexList} is slash separated list of indexes to ignore on the specified repository name, comma separated between repo names, e.g. &noindex=repo1/index1/index2,repo2/index3/index4 
     
     format=rss, json or html.
